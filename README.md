@@ -159,6 +159,10 @@ Submit bug reports and changes to existing library functionality to the respecti
 
 Changes to the unified build system, dependency pins, packaging, documentation, and release infrastructure belong in this repository.
 
+## Citation
+
+If you use PicoGK in published work, please cite it using the metadata in [CITATION.cff](https://github.com/leap71/PicoGK/blob/main/CITATION.cff) and include the PicoGK version you used.
+
 ## License
 
 PicoGK.Legacy's first-party build infrastructure, scripts, tests, and documentation are licensed under the [Apache License, Version 2.0](LICENSE.txt) (`Apache-2.0`), unless otherwise noted.
